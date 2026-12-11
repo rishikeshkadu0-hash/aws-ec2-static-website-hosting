@@ -1,0 +1,51 @@
+# AWS EC2 Static Website Hosting with Nginx and S3 Backup
+
+## Project Overview
+This project demonstrates hosting a static website on Amazon Web Services (AWS) using an EC2 instance and the Nginx web server.
+
+A separate backup copy of the website's HTML file is stored manually in a private Amazon S3 bucket.
+
+## Technologies Used
+- AWS EC2
+- Amazon Linux 2023
+- Nginx Web Server
+- AWS VPC
+- AWS Security Groups
+- Amazon S3
+- HTML and CSS
+
+## Architecture
+1. A visitor opens the website in a browser.
+2. HTTP traffic reaches the EC2 instance through the AWS network.
+3. The security group allows HTTP traffic on port 80.
+4. Nginx serves the website's `index.html` file.
+5. A separate manual upload stores a backup copy in a private S3 bucket.
+
+## Implementation Steps
+1. Launched an EC2 instance using Amazon Linux 2023.
+2. Connected to the instance using EC2 Instance Connect.
+3. Installed and started Nginx.
+4. Created a custom static website using HTML and CSS.
+5. Configured security group rules for HTTP access.
+6. Tested the website through a browser.
+7. Created a private S3 bucket and uploaded `index.html` as a backup.
+
+## Website File Location
+`/usr/share/nginx/html/index.html`
+
+## Learning Outcomes
+- Understanding cloud computing fundamentals.
+- Deploying and managing EC2 instances.
+- Basic Linux server administration.
+- Installing and managing Nginx.
+- Understanding VPC and security groups.
+- Using Amazon S3 for object storage and backup.
+
+## Future Scope
+- HTTPS configuration.
+- Automated backups.
+- CI/CD pipeline using GitHub.
+- Server monitoring and logging.
+
+## Important Note
+The S3 backup is manually uploaded and is not automatically synchronized with the EC2 website. This project is developed for academic learning purposes.
